@@ -1,0 +1,12 @@
+{
+  "jobs": [
+    {
+      "mode": "normalize",
+      "request": {
+        "value": "22",
+        "unit": "kW",
+        "field_id": "rated_power"
+      }
+    }
+  ]
+}

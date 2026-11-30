@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "catalog_revision", "repository", "sources", "records"],
+  "properties": {
+    "schema_version": {"const": "2.3.0"},
+    "catalog_revision": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "repository": {"const": "ngtuandat0910/DAT_INDUSTRIAL_KNOWLEDGE_BASE"},
+    "note": {"type": "string"},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}}
+  },
+  "$defs": {
+    "nonempty": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "manufacturer", "title", "revision", "url", "sha256", "accessed_on", "kind", "public_metadata_allowed"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonempty"}, "manufacturer": {"$ref": "#/$defs/nonempty"}, "title": {"$ref": "#/$defs/nonempty"},
+        "revision": {"$ref": "#/$defs/nonempty"}, "url": {"type": "string", "pattern": "^https://[^\\s]+$"},
+        "sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"}, "accessed_on": {"type": "string", "format": "date"},
+        "kind": {"enum": ["OFFICIAL", "SECONDARY"]}, "public_metadata_allowed": {"type": "boolean"}
+      }
+    },
+    "record": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "manufacturer", "category", "series", "sku", "scope", "revision_context", "region", "field_id", "raw_value", "unit", "condition", "evidence", "review_state", "reviewed_on"],
+      "properties": {
+        "id": {"$ref": "#/$defs/nonempty"}, "manufacturer": {"$ref": "#/$defs/nonempty"}, "category": {"enum": ["VFD", "PLC", "HMI", "SERVO"]},
+        "series": {"$ref": "#/$defs/nonempty"}, "sku": {"type": ["string", "null"], "minLength": 1}, "scope": {"enum": ["SKU", "SERIES"]},
+        "revision_context": {"$ref": "#/$defs/nonempty"}, "region": {"$ref": "#/$defs/nonempty"}, "field_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+        "raw_value": {"$ref": "#/$defs/nonempty"}, "unit": {"type": "string"}, "condition": {"$ref": "#/$defs/nonempty"},
+        "evidence": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["source_id", "locator"], "properties": {"source_id": {"$ref": "#/$defs/nonempty"}, "locator": {"$ref": "#/$defs/nonempty"}}}},
+        "review_state": {"enum": ["CANDIDATE", "REVIEWED", "CONFLICT", "SUPERSEDED"]}, "reviewed_on": {"type": ["string", "null"], "format": "date"}
+      },
+      "allOf": [{"if": {"properties": {"scope": {"const": "SKU"}}}, "then": {"properties": {"sku": {"type": "string", "pattern": "\\S"}}}, "else": {"properties": {"sku": {"type": "null"}}}}]
+    }
+  }
+}

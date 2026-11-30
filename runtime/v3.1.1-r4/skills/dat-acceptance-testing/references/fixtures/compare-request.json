@@ -1,0 +1,30 @@
+{
+  "a": {
+    "manufacturer": "TEST",
+    "category": "VFD",
+    "series": "TEST-SERIES",
+    "sku": "TEST-A",
+    "revision_context": "R1",
+    "region": "TEST-REGION",
+    "duty": "HD",
+    "voltage_class": "400V class",
+    "frame": "F1"
+  },
+  "b": {
+    "manufacturer": "ALT",
+    "category": "VFD",
+    "series": "TEST-SERIES",
+    "sku": "TEST-B",
+    "revision_context": "R1",
+    "region": "TEST-REGION",
+    "duty": "HD",
+    "voltage_class": "400V class",
+    "frame": "F1"
+  },
+  "fields": [
+    {
+      "field_id": "width",
+      "condition": "rated, documented test condition A"
+    }
+  ]
+}

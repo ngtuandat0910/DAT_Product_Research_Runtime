@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.3.0",
+  "catalog_revision": "1.2.0",
+  "repository": "ngtuandat0910/DAT_INDUSTRIAL_KNOWLEDGE_BASE",
+  "sources": [
+    {
+      "id": "INVT-GD200A-WEB",
+      "manufacturer": "INVT",
+      "title": "GD200A official product page",
+      "revision": "unknown",
+      "url": "https://www.invt.com/products/gd200a-series-vfd-drive-21",
+      "sha256": null,
+      "accessed_on": "2026-11-29",
+      "kind": "OFFICIAL",
+      "public_metadata_allowed": true
+    },
+    {
+      "id": "DELTA-C2000-INDEX",
+      "manufacturer": "Delta",
+      "title": "C2000 Plus / C2000 Series product page",
+      "revision": "unknown",
+      "url": "https://www.deltaww.com/en-US/products/Inverters-AC-Motor-Drives/218",
+      "sha256": null,
+      "accessed_on": "2026-11-29",
+      "kind": "OFFICIAL",
+      "public_metadata_allowed": true
+    }
+  ],
+  "records": [
+    {
+      "id": "INVT-GD200A-WEB-rated_power",
+      "manufacturer": "INVT",
+      "category": "VFD",
+      "series": "GD200A",
+      "sku": null,
+      "scope": "SERIES",
+      "revision_context": "unknown",
+      "region": "Global web listing",
+      "field_id": "rated_power",
+      "raw_value": "0.75–3000",
+      "unit": "kW",
+      "condition": "Series-level website statement; applicability to specific SKU and duty not established",
+      "evidence": [
+        {
+          "source_id": "INVT-GD200A-WEB",
+          "locator": "Product introduction, series range"
+        }
+      ],
+      "review_state": "CANDIDATE",
+      "reviewed_on": null
+    },
+    {
+      "id": "INVT-GD200A-WEB-simple_plc",
+      "manufacturer": "INVT",
+      "category": "VFD",
+      "series": "GD200A",
+      "sku": null,
+      "scope": "SERIES",
+      "revision_context": "unknown",
+      "region": "Global web listing",
+      "field_id": "simple_plc",
+      "raw_value": "Listed as a function",
+      "unit": "",
+      "condition": "Series-level website statement; applicability to specific SKU and duty not established",
+      "evidence": [
+        {
+          "source_id": "INVT-GD200A-WEB",
+          "locator": "Features, section 1"
+        }
+      ],
+      "review_state": "CANDIDATE",
+      "reviewed_on": null
+    },
+    {
+      "id": "INVT-GD200A-WEB-mounting_method",
+      "manufacturer": "INVT",
+      "category": "VFD",
+      "series": "GD200A",
+      "sku": null,
+      "scope": "SERIES",
+      "revision_context": "unknown",
+      "region": "Global web listing",
+      "field_id": "mounting_method",
+      "raw_value": "Wall / flange / floor",
+      "unit": "",
+      "condition": "Series-level website statement; applicability to specific SKU and duty not established",
+      "evidence": [
+        {
+          "source_id": "INVT-GD200A-WEB",
+          "locator": "Features, section 1"
+        }
+      ],
+      "review_state": "CANDIDATE",
+      "reviewed_on": null
+    }
+  ],
+  "note": "Three CANDIDATE series facts from GitHub catalog revision 1.1.0, blob db8105a3c658321f9bc00b4d5407b4023998ba8b; Delta official discovery URL added. Zero reviewed SKU records. Reopen manufacturer sources before use. Historical repository field retained for schema compatibility."
+}

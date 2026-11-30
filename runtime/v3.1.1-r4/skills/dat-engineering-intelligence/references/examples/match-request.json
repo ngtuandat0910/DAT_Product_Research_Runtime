@@ -1,0 +1,36 @@
+{
+  "reference": {
+    "manufacturer": "TEST",
+    "category": "VFD",
+    "series": "TEST-SERIES",
+    "sku": "TEST-A",
+    "revision_context": "R1",
+    "region": "TEST-REGION",
+    "duty": "HD",
+    "voltage_class": "400V class",
+    "frame": "F1"
+  },
+  "candidates": [
+    {
+      "manufacturer": "ALT",
+      "category": "VFD",
+      "series": "TEST-SERIES",
+      "sku": "TEST-B",
+      "revision_context": "R1",
+      "region": "TEST-REGION",
+      "duty": "HD",
+      "voltage_class": "400V class",
+      "frame": "F1"
+    }
+  ],
+  "conditions": {
+    "supply_voltage": "rated, documented test condition A",
+    "supply_phase": "rated, documented test condition A",
+    "output_current": "rated, documented test condition A",
+    "overload_percent": "rated, documented test condition A",
+    "overload_duration": "rated, documented test condition A",
+    "overload_cycle": "rated, documented test condition A",
+    "motor_types": "rated, documented test condition A",
+    "operating_modes": "rated, documented test condition A"
+  }
+}

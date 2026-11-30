@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "plugin_id": "plugins_6afc4de1d7888191ad13509b9f170ddd",
+  "baseline_release": "pluginrel_6b0c075b20c08191a140b9731438bbf6",
+  "baseline_version": "3.1.0",
+  "runtime_version": "2.6.2",
+  "logo_hash_provenance": "Existing DAT product-research/index.json asset registry; actual binary not accessible in authoring session. Runtime verifies bytes before use.",
+  "files": {
+    "skills/dat-product-research/scripts/dat_engine.py": [
+      24768,
+      "a1cedc1388fd6f4543b218ed89ac69fa0ead20bdb530659ce50d03186c6d870c"
+    ],
+    "skills/dat-product-research/scripts/dat_engine_v22.py": [
+      7368,
+      "90413fd65a3e0f078a46f49351191a250e42d6e0c2cda9955540372f46c2eb91"
+    ],
+    "skills/dat-product-research/scripts/stability.py": [
+      10534,
+      "5c5482946f61844442b7720aff902fa57add9b8d9c699fd6e23025014973c247"
+    ],
+    "skills/dat-product-research/scripts/requirements.txt": [
+      66,
+      "452f316b220018c9b1d359d5918051de574ca11f44fa64218da0986c89f74024"
+    ],
+    "skills/dat-product-research/references/report-schema.json": [
+      13685,
+      "84d50c6c428db88274384990dd5b497fab79ec34ec93fe2d9c477c2cb8685050"
+    ],
+    "skills/dat-product-research/references/detail-fields.json": [
+      7865,
+      "8084887ea55c97f41ef2ba4c3ef989bbbe8e89d92ae731938e51a6ea3fc30a50"
+    ],
+    "skills/dat-product-research/references/sections.json": [
+      737,
+      "0bef28d39a0f81f46a98ff41364d18e8b325260e6d157ea569034223a17783b2"
+    ],
+    "skills/dat-product-research/assets/dat-logo.png": [
+      29651,
+      "a95c8cb45ebf0123c3ffa522c39d62dfef6d4b58fed2abf3d7f0af18cff57d66"
+    ]
+  },
+  "reference_only": {
+    "skills/dat-rnd-report/references/RD-CMP-001.docx": 44987
+  },
+  "approved_logo_variants": {
+    "skills/dat-product-research/assets/dat-logo-user-20261129.png": {
+      "size_bytes": 6557,
+      "sha256": "0837f3d51e6d695337558b608ef53ff1193f723aa4a02959e70b62bb0dba4fa5",
+      "provenance": "User uploaded PNG 2026-11-29; exact original bytes, 800 x 310."
+    }
+  },
+  "patch": "V3.1.1: drawing absence no longer blocks complete; only engine hash changed."
+}

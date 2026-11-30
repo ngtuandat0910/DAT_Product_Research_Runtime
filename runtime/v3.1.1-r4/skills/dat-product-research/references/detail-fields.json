@@ -1,0 +1,402 @@
+{
+  "VFD": {
+    "5": [
+      "sku_equivalence"
+    ],
+    "6": [
+      "altitude",
+      "carrier_frequency",
+      "derating",
+      "duty",
+      "input_current",
+      "mass",
+      "operating_temperature",
+      "output_current",
+      "output_frequency",
+      "overload_cycle",
+      "overload_duration",
+      "overload_percent",
+      "protection_rating",
+      "rated_power",
+      "speed_accuracy",
+      "speed_range",
+      "starting_torque",
+      "supply_frequency",
+      "supply_phase",
+      "supply_voltage",
+      "torque_accuracy",
+      "torque_response"
+    ],
+    "7": [
+      "acceleration",
+      "autotune",
+      "closed_loop_vector",
+      "command_sources",
+      "configuration_limits",
+      "dc_braking",
+      "deceleration",
+      "encoder_feedback",
+      "fault_recovery",
+      "flying_start",
+      "motor_types",
+      "multi_speed",
+      "operating_modes",
+      "pid",
+      "pm_control",
+      "programmable_plc",
+      "regenerative_braking",
+      "sensorless_vector",
+      "simple_plc",
+      "skip_frequency",
+      "stall_prevention",
+      "torque_control",
+      "vf"
+    ],
+    "8": [
+      "analog_inputs",
+      "analog_outputs",
+      "digital_inputs",
+      "digital_outputs",
+      "high_speed_input",
+      "high_speed_output",
+      "terminal_signal_levels"
+    ],
+    "9": [
+      "communication_limits",
+      "modbus_registers",
+      "network_options",
+      "physical_ports",
+      "protocols"
+    ],
+    "10": [
+      "cable_clearance",
+      "clearance_bottom",
+      "clearance_side",
+      "clearance_top",
+      "cooling",
+      "depth",
+      "fasteners",
+      "heat_loss",
+      "height",
+      "hole_diameter",
+      "mounting_centers",
+      "mounting_method",
+      "mounting_orientation",
+      "width"
+    ],
+    "11": [
+      "accessories",
+      "braking_resistor",
+      "braking_unit",
+      "emc_filter",
+      "encoder_card",
+      "io_card",
+      "keypad",
+      "network_card",
+      "options",
+      "reactor"
+    ],
+    "13": [
+      "emc",
+      "protective_functions",
+      "safety_functions"
+    ]
+  },
+  "PLC": {
+    "5": [
+      "sku_equivalence"
+    ],
+    "6": [
+      "altitude",
+      "cpu_performance",
+      "data_memory",
+      "derating",
+      "expansion_capacity",
+      "mass",
+      "operating_temperature",
+      "program_memory",
+      "protection_rating",
+      "retentive_memory",
+      "scan_time",
+      "supply_voltage"
+    ],
+    "7": [
+      "command_sources",
+      "configuration_limits",
+      "execution_tasks",
+      "fault_recovery",
+      "high_speed_counter",
+      "interrupts",
+      "motion_control",
+      "operating_modes",
+      "pid",
+      "program_migration",
+      "programming_languages",
+      "pulse_output"
+    ],
+    "8": [
+      "analog_inputs",
+      "analog_outputs",
+      "digital_inputs",
+      "digital_outputs",
+      "high_speed_input",
+      "high_speed_output",
+      "io_expansion",
+      "signal_levels"
+    ],
+    "9": [
+      "communication_limits",
+      "connection_limits",
+      "network_roles",
+      "physical_ports",
+      "protocols"
+    ],
+    "10": [
+      "cable_clearance",
+      "clearance_bottom",
+      "clearance_side",
+      "clearance_top",
+      "cooling",
+      "depth",
+      "din_rail",
+      "expansion_clearance",
+      "fasteners",
+      "height",
+      "hole_diameter",
+      "mounting_centers",
+      "mounting_method",
+      "mounting_orientation",
+      "width"
+    ],
+    "11": [
+      "accessories",
+      "expansion_modules",
+      "options",
+      "programming_software"
+    ],
+    "13": [
+      "emc",
+      "protective_functions",
+      "safety_functions"
+    ]
+  },
+  "HMI": {
+    "5": [
+      "sku_equivalence"
+    ],
+    "6": [
+      "altitude",
+      "brightness",
+      "cpu",
+      "derating",
+      "display_size",
+      "mass",
+      "memory",
+      "operating_temperature",
+      "protection_rating",
+      "resolution",
+      "supply_voltage",
+      "touch_type"
+    ],
+    "7": [
+      "alarm",
+      "command_sources",
+      "configuration_limits",
+      "data_logging",
+      "fault_recovery",
+      "history",
+      "macro",
+      "operating_modes",
+      "recipe",
+      "remote_access",
+      "trend",
+      "user_management"
+    ],
+    "8": [
+      "analog_inputs",
+      "analog_outputs",
+      "digital_inputs",
+      "digital_outputs"
+    ],
+    "9": [
+      "communication_limits",
+      "physical_ports",
+      "plc_drivers",
+      "protocols",
+      "simultaneous_connections"
+    ],
+    "10": [
+      "cable_clearance",
+      "clamp_clearance",
+      "clearance_bottom",
+      "clearance_side",
+      "clearance_top",
+      "connector_clearance",
+      "cooling",
+      "cutout_height",
+      "cutout_width",
+      "depth",
+      "fasteners",
+      "height",
+      "hole_diameter",
+      "mounting_centers",
+      "mounting_method",
+      "mounting_orientation",
+      "panel_thickness",
+      "width"
+    ],
+    "11": [
+      "accessories",
+      "options",
+      "programming_software",
+      "runtime_license"
+    ],
+    "13": [
+      "emc",
+      "protective_functions",
+      "safety_functions"
+    ]
+  },
+  "SERVO": {
+    "5": [
+      "sku_equivalence"
+    ],
+    "6": [
+      "altitude",
+      "derating",
+      "feedback_resolution",
+      "inertia",
+      "mass",
+      "max_speed",
+      "operating_temperature",
+      "overload",
+      "peak_current",
+      "peak_torque",
+      "protection_rating",
+      "rated_current",
+      "rated_speed",
+      "rated_torque",
+      "supply_voltage"
+    ],
+    "7": [
+      "autotune",
+      "command_sources",
+      "configuration_limits",
+      "electronic_gear",
+      "encoder_feedback",
+      "fault_recovery",
+      "homing",
+      "motion_functions",
+      "motor_drive_pairing",
+      "operating_modes",
+      "position_control",
+      "regeneration",
+      "speed_control",
+      "torque_control"
+    ],
+    "8": [
+      "analog_inputs",
+      "analog_outputs",
+      "digital_inputs",
+      "digital_outputs",
+      "encoder_interface",
+      "pulse_interface",
+      "signal_levels"
+    ],
+    "9": [
+      "communication_limits",
+      "motion_protocols",
+      "physical_ports",
+      "protocols"
+    ],
+    "10": [
+      "bolt_pattern",
+      "brake_dimensions",
+      "cable_clearance",
+      "clearance_bottom",
+      "clearance_side",
+      "clearance_top",
+      "connector_orientation",
+      "cooling",
+      "depth",
+      "fasteners",
+      "flange",
+      "height",
+      "hole_diameter",
+      "key_dimensions",
+      "mounting_centers",
+      "mounting_method",
+      "mounting_orientation",
+      "pilot_diameter",
+      "shaft_diameter",
+      "shaft_length",
+      "width"
+    ],
+    "11": [
+      "accessories",
+      "brake_resistor",
+      "encoder_cables",
+      "motor_cables",
+      "options"
+    ],
+    "13": [
+      "emc",
+      "protective_functions",
+      "safety_functions"
+    ]
+  },
+  "OTHER": {
+    "5": [
+      "sku_equivalence"
+    ],
+    "6": [
+      "altitude",
+      "derating",
+      "mass",
+      "operating_temperature",
+      "protection_rating",
+      "supply_voltage"
+    ],
+    "7": [
+      "command_sources",
+      "configuration_limits",
+      "fault_recovery",
+      "operating_modes"
+    ],
+    "8": [
+      "analog_inputs",
+      "analog_outputs",
+      "digital_inputs",
+      "digital_outputs"
+    ],
+    "9": [
+      "communication_limits",
+      "physical_ports",
+      "protocols"
+    ],
+    "10": [
+      "cable_clearance",
+      "clearance_bottom",
+      "clearance_side",
+      "clearance_top",
+      "cooling",
+      "depth",
+      "fasteners",
+      "height",
+      "hole_diameter",
+      "mounting_centers",
+      "mounting_method",
+      "mounting_orientation",
+      "width"
+    ],
+    "11": [
+      "accessories",
+      "options"
+    ],
+    "13": [
+      "emc",
+      "protective_functions",
+      "safety_functions"
+    ]
+  }
+}

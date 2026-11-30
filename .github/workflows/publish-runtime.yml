@@ -1,0 +1,45 @@
+name: Publish byte-identical DAT Runtime R4
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'runtime/v3.1.1-r4/**'
+      - 'build_runtime.py'
+      - '.github/workflows/publish-runtime.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dat-runtime-r4
+  cancel-in-progress: false
+jobs:
+  verify-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reconstruct and verify original SHA-256
+        run: docker run --rm -v "$PWD:/work" -w /work python:3.13-slim-trixie python build_runtime.py
+      - name: Upload verified binary
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: DAT_Runtime_R4
+          path: dist/*
+          if-no-files-found: error
+      - name: Publish exact archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          cd dist
+          sha256sum -c DAT_Product_Research_Runtime_V3.1.1_R4.zip.sha256
+          if gh release view dat-runtime-v3.1.1-r4 >/dev/null 2>&1; then
+            echo "Existing release; not overwritten"
+            exit 1
+          fi
+          gh release create dat-runtime-v3.1.1-r4 --target "$SHA" --title "DAT Product Research Runtime V3.1.1 R4" --notes "Byte-identical original archive verified by SHA-256. Host retrieval is not yet accepted. No MCP or API key." "DAT_Product_Research_Runtime_V3.1.1_R4.zip" "DAT_Product_Research_Runtime_V3.1.1_R4.zip.sha256"

@@ -1,0 +1,10 @@
+# V2.6.0 — Report Runtime
+- Khôi phục và kiểm chứng SHA-256 toàn bộ 7 tệp text cần cho canonical report CLI V2.2; không thay schema/engine. Bổ sung runtime lock và wrapper nạp resource từ package/thư mục/ZIP/TAR.GZ hoặc recovery kit, logo PNG gốc khóa SHA-256 theo registry DAT. Không có logo thay thế hoặc auto-network.
+- Prepare chạy preflight → validate → report → check-pdf → Excel tùy chọn trên snapshot; ghi hash và log, preview, không ghi đè output. Attest là receipt của người/tác nhân đã xem trực quan, không phê duyệt kỹ thuật/site.
+- 19/19 kiểm thử V2.6 đạt với canonical engine thật, dữ liệu và logo fixture tạm thời. Smoke report 23 trang, Excel và 5 preview; xem trực quan trang 1, 12, 21, 22, 23; hàng dài có thể chia qua trang, cần xem toàn bộ khi phát hành. Logo thật chưa kiểm thử vì download archive DNS lỗi và asset GitHub 404. Không đánh dấu preflight production PASS. DOCX retained trong account package, không copy vào recovery kit, chỉ tham chiếu.
+- Chưa nghiệm thu end-to-end ChatGPT/Codex Windows với PDF và thông số sản phẩm thật. Recovery ZIP có 7 file nguồn và runner, không phải full plugin và không chứa logo gốc; cần PNG byte-match hoặc full package được phép truy cập. Không công khai private assets/log/customer data.
+
+## V2.6.1 — logo DAT người dùng cung cấp 29/11/2026
+Logo PNG mới 800 × 310 px, 6.557 bytes, SHA-256 `0837f3d51e6d695337558b608ef53ff1193f723aa4a02959e70b62bb0dba4fa5` được khóa riêng trong runtime-lock. Giữ nguyên logo 768 × 291 cũ trong package account; runner ưu tiên file `assets/dat-logo-user-20261129.png` nếu có, hoặc logo cũ đúng hash, hoặc `--logo` trùng một trong hai hash. Không chấp nhận logo bất kỳ khác. Recovery kit mới đã chứa logo người dùng cung cấp; bỏ `--logo` khi chạy. Không public tài sản DAT. Quy tắc này thay thế mọi mô tả trước đó rằng recovery kit không chứa logo hoặc chỉ có một hash.
+
+V2.6.1: preflight PASS với logo người dùng cung cấp, PDF 23 trang + Excel xuất thành công (fixture kỹ thuật), 19/19 runtime và 38/38 stability test PASS. Chưa nghiệm thu host ChatGPT/Codex hoặc report sản phẩm thật.

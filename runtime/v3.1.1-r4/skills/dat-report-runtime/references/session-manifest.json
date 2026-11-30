@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "files": {
+    "skills/dat-acceptance-testing/scripts/dat_acceptance.py": "9ad0fd4ad09a6e402e3b78f7b113ed4e714ecf7ed3f2aa5b030b7eca18415ab9",
+    "skills/dat-acceptance-testing/scripts/stress_report.py": "8f3ac1dc72aae55354d3e66217378e42cd31f477c3fedec777dce0283d646880",
+    "skills/dat-engineering-intelligence/scripts/dat_intelligence.py": "9029db9abd8557b5909f288edac6db11e434c409557d0e1b4c16d1da801dd97a",
+    "skills/dat-engineering-intelligence/scripts/dat_report_html.py": "a584102def9c9975a96162515b9b297a9cdd2a046de7572708e8b21c2d4b1301",
+    "skills/dat-invt-ingestion/scripts/invt_crawler.py": "100cfc5d2bc97ecf1fbdaec7ff9f85a2e0ddcf6b4a95333d999857cbdd473b72",
+    "skills/dat-pdf-sku/scripts/dat_pdf_sku.py": "45d0ce1908a37fdf95dc2973cd66345527db40244aea1ccf0b369be4fe381747",
+    "skills/dat-pdf-sku/scripts/requirements.txt": "0f4844bf93746e7c86cee95f41fe41db5088374b2d41bb2046ad13e033d4560a",
+    "skills/dat-product-research/scripts/dat_engine.py": "a1cedc1388fd6f4543b218ed89ac69fa0ead20bdb530659ce50d03186c6d870c",
+    "skills/dat-product-research/scripts/dat_engine_v22.py": "90413fd65a3e0f078a46f49351191a250e42d6e0c2cda9955540372f46c2eb91",
+    "skills/dat-product-research/scripts/dat_kb.py": "9a567e6897eec9ae801846db58ff55594202b8e2f23fb60f0632265cb6684ef5",
+    "skills/dat-product-research/scripts/requirements.txt": "452f316b220018c9b1d359d5918051de574ca11f44fa64218da0986c89f74024",
+    "skills/dat-product-research/scripts/stability.py": "5c5482946f61844442b7720aff902fa57add9b8d9c699fd6e23025014973c247",
+    "skills/dat-report-runtime/scripts/dat_runtime.py": "89e29f046d44a1c3cf8cff1dce60282f0d98f64d114fc434f4e4596946ab3f1c",
+    "skills/dat-report-runtime/scripts/dat_session.py": "539b18657e8365728a7d7b72ac5b42e85cfa788832947429ea6ca93f29438c33",
+    "skills/dat-product-research/references/report-schema.json": "84d50c6c428db88274384990dd5b497fab79ec34ec93fe2d9c477c2cb8685050",
+    "skills/dat-product-research/references/detail-fields.json": "8084887ea55c97f41ef2ba4c3ef989bbbe8e89d92ae731938e51a6ea3fc30a50",
+    "skills/dat-product-research/references/sections.json": "0bef28d39a0f81f46a98ff41364d18e8b325260e6d157ea569034223a17783b2",
+    "skills/dat-product-research/assets/dat-logo-user-20261129.png": "0837f3d51e6d695337558b608ef53ff1193f723aa4a02959e70b62bb0dba4fa5",
+    "skills/dat-report-runtime/references/runtime-lock.json": "ec0e4c56752ebda60d030c0cece1b4fce5dc845279b32e2ade95f4d4af3ea8ca"
+  }
+}

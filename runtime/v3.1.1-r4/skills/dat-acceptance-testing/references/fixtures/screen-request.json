@@ -1,0 +1,66 @@
+{
+  "category": "VFD",
+  "context": {
+    "region": "TEST-REGION",
+    "duty": "HD",
+    "voltage_class": "400V class"
+  },
+  "requirements": [
+    {
+      "field_id": "supply_voltage",
+      "operator": "eq",
+      "value": "400",
+      "unit": "V",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "supply_phase",
+      "operator": "eq",
+      "value": "3",
+      "unit": "phase",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "output_current",
+      "operator": "min",
+      "value": "45",
+      "unit": "A",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "overload_percent",
+      "operator": "min",
+      "value": "150",
+      "unit": "%",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "overload_duration",
+      "operator": "min",
+      "value": "60",
+      "unit": "s",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "overload_cycle",
+      "operator": "eq",
+      "value": "600",
+      "unit": "s",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "motor_types",
+      "operator": "text_eq",
+      "value": "IM",
+      "unit": "",
+      "condition": "rated, documented test condition A"
+    },
+    {
+      "field_id": "operating_modes",
+      "operator": "text_eq",
+      "value": "SVC",
+      "unit": "",
+      "condition": "rated, documented test condition A"
+    }
+  ]
+}

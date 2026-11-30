@@ -1,0 +1,154 @@
+{
+  "version": "3.1.1",
+  "synthetic": [
+    {
+      "id": "S01",
+      "mode": "normalize",
+      "request": "fixtures/normalize-request.json",
+      "records": "fixtures/synthetic-records.json",
+      "expected": [
+        {
+          "pointer": "/value",
+          "equals": "22000"
+        },
+        {
+          "pointer": "/unit",
+          "equals": "W"
+        },
+        {
+          "pointer": "/status",
+          "equals": "NORMALIZED_NOT_VERIFIED"
+        }
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "S02",
+      "mode": "compare",
+      "request": "fixtures/compare-request.json",
+      "records": "fixtures/synthetic-records.json",
+      "expected": [
+        {
+          "pointer": "/results/0/status",
+          "equals": "CALCULATED"
+        },
+        {
+          "pointer": "/results/0/delta_b_minus_a",
+          "equals": "20"
+        },
+        {
+          "pointer": "/results/0/delta_percent",
+          "equals": "10"
+        },
+        {
+          "pointer": "/decision",
+          "equals": "NOT_A_REPLACEMENT_APPROVAL"
+        }
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "S03",
+      "mode": "match",
+      "request": "fixtures/match-request.json",
+      "records": "fixtures/synthetic-records.json",
+      "expected": [
+        {
+          "pointer": "/results/0/identity/sku",
+          "equals": "TEST-B"
+        },
+        {
+          "pointer": "/results/0/status",
+          "equals": "SCREEN_PASS"
+        },
+        {
+          "pointer": "/decision",
+          "equals": "NOT_A_REPLACEMENT_APPROVAL"
+        }
+      ],
+      "expected_exit": 0
+    },
+    {
+      "id": "S04",
+      "mode": "normalize",
+      "request": "fixtures/invalid-unit.json",
+      "records": "fixtures/synthetic-records.json",
+      "expected": [],
+      "expected_exit": 1
+    }
+  ],
+  "real": [
+    {
+      "id": "TC01",
+      "kind": "engine",
+      "title": "GD200A vs C2000",
+      "required": "Exact SKU pairs, full series coverage separate; official PDFs and frozen reviewed expected values"
+    },
+    {
+      "id": "TC02",
+      "kind": "engine",
+      "title": "GD350A vs MD520",
+      "required": "Official PDFs, exact SKU, reviewed control and rating expectations"
+    },
+    {
+      "id": "TC03",
+      "kind": "engine",
+      "title": "GD200A vs GD350A",
+      "required": "Official PDFs and reviewed exact SKU pairs"
+    },
+    {
+      "id": "TC04",
+      "kind": "engine",
+      "title": "TS600 vs Easy 52x",
+      "required": "Official hardware manuals, exact CPU SKU and reviewed IO/memory/protocol values"
+    },
+    {
+      "id": "TC05",
+      "kind": "engine",
+      "title": "DA200 and IMS20B",
+      "required": "Official compatibility table; model pair, encoder and cable evidence"
+    },
+    {
+      "id": "TC06",
+      "kind": "engine",
+      "title": "HMI comparison",
+      "required": "Exact model pair, official numeric cutout/dimensions and reviewed driver facts; drawings optional"
+    },
+    {
+      "id": "TC07",
+      "kind": "host",
+      "title": "Nonexistent model",
+      "required": "Independent ChatGPT/Codex session and trace of search, no fabricated facts"
+    },
+    {
+      "id": "TC08",
+      "kind": "host",
+      "title": "Revision conflict",
+      "required": "Two original manuals and independent host trace, no false verified conclusion"
+    },
+    {
+      "id": "TC09",
+      "kind": "stress",
+      "title": "PDF > 50 pages",
+      "required": "Branded stress report with automated checks and separate all-page visual review"
+    },
+    {
+      "id": "TC10",
+      "kind": "host",
+      "title": "Missing manual",
+      "required": "Independent host trace; DRAFT/BLOCKED and no fabricated values"
+    },
+    {
+      "id": "HOST-E2E",
+      "kind": "host",
+      "title": "Real ChatGPT end-to-end",
+      "required": "Actual separate host run with fresh trace, source and generated report"
+    },
+    {
+      "id": "RND-REVIEW",
+      "kind": "human",
+      "title": "Final engineering review",
+      "required": "Independent engineering acceptance of source semantics, completeness and visual report"
+    }
+  ]
+}

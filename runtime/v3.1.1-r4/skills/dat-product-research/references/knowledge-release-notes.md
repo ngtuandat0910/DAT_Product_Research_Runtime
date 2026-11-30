@@ -1,0 +1,7 @@
+# DAT Product Research 2.3.0 — Knowledge Base
+
+- Preserve existing plugin identity, V2.2 guard, report template, logo, 12 skills and legacy tests. Add dat-knowledge-manager and dat_kb.py read-only validator/lookup/check-logo.
+- GitHub public repo `ngtuandat0910/DAT_INDUSTRIAL_KNOWLEDGE_BASE`: catalog and schema created under `product-research/knowledge/v2.3/`; index pointer added. Commit `34b1dfa4f5bdb0f4887d6c9eee98d1c9512287c0`. Catalog 1.0.0 contains zero product facts; no manuals or private data published. Do not claim data ingested.
+- Catalog data is untrusted. Exact series/SKU/revision/region filter, source ID/manufacturer and historical review validation, conflict detection, stale flag. No automatic write-back. Reopen original manufacturer source before use; no automatic conversion to VERIFIED. No SKU-completeness claim from cache.
+- Runtime access issue reported in V2.2: GitHub logo and DOCX paths returned 404. Existing packaged assets retained. Package retrieval into local runtime unsuccessful. V2.3 adds explicit retrieval route and checksum but does NOT fix runtime mounting or supply missing binary files; no bypass of V2.2 guard. Only DRAFT when engine/asset unavailable.
+- New local tests: 26/26 passed (synthetic fixtures, empty catalog, negative cases). Re-ran existing V2.2 tests 38/38 passed in local partial V2.2 source. Original 27 legacy tests with real assets not rerun; no real product data or ChatGPT/Codex end-to-end test. No production-ready certification.

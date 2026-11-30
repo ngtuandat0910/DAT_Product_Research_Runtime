@@ -1,0 +1,12 @@
+{
+  "document": {
+    "sha256": "REPLACE_WITH_ORIGINAL_PDF_SHA256",
+    "title": "REPLACE_WITH_DOCUMENT_TITLE",
+    "revision": "REPLACE_WITH_REVISION",
+    "source_url": "REPLACE_WITH_SOURCE_URL_OR_LOCAL_REFERENCE",
+    "manufacturer": "TEST_ONLY",
+    "series": "TEST_ONLY",
+    "category": "VFD"
+  },
+  "candidates": []
+}

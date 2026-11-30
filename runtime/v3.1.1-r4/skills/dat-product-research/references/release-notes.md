@@ -1,0 +1,2 @@
+# Lịch sử phát triển (tham chiếu phục dựng)
+V2.0: 12 skills, hợp đồng JSON, chuẩn 20 mục, CLI extract/drawing/validate/report/check-pdf/excel/test. V2.1: chuẩn Rev 1.1, field_id/variant_ids và bao phủ toàn SKU/frame. Các release notes riêng trong thư mục này mô tả V2.2–V3.1.1. V3.1.1 bỏ bắt buộc bản vẽ, giữ bảng số kích thước và nguồn. Không coi kết quả lịch sử là kết quả chạy mới. Không chứng nhận production-ready khi chưa nghiệm thu host và sản phẩm thật.
